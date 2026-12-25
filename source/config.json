@@ -1,0 +1,63 @@
+{
+ "clearance": 0.7,
+ "tilt_deg": 18,
+ "controller_origin": [
+  0,
+  -45,
+  166
+ ],
+ "mm_per_unit": 18.6,
+ "hand_scale": 1.24,
+ "upper_arm_stretch": 1.07,
+ "forearm_stretch": 0.9,
+ "shoulder_stretch": 1.05,
+ "head_scale": 1.04,
+ "shoulder_mid": [
+  0,
+  -14,
+  165
+ ],
+ "spine_bend_deg": {
+  "root": 8,
+  "spine05": 4,
+  "spine04": 5,
+  "spine03": 6,
+  "spine02": 9,
+  "spine01": 9
+ },
+ "base": [
+  156,
+  170,
+  18
+ ],
+ "base_centre_y": 5,
+ "printers": [
+  "Bambu Lab P1S",
+  "Bambu Lab A1"
+ ],
+ "layer": 0.2,
+ "walls": 3,
+ "infill": 15,
+ "arm_bulk": 1.24,
+ "leg_bulk": 1.12,
+ "torso_bulk": [
+  1.05,
+  1.12
+ ],
+ "neck_bulk": 1.16,
+ "foot_scale": 1.08,
+ "finger_bulk": [
+  1.08,
+  1.1,
+  1.1,
+  1.13,
+  1.28
+ ],
+ "wrist_bulk": 1.3,
+ "name_panel": [
+  40,
+  8,
+  1.2
+ ],
+ "print_mass_g": 500
+}
