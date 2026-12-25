@@ -42,7 +42,7 @@ The scripts are shared for reference and are not a one-click build: they expect 
 ## Credits
 
 - Body base mesh: [MakeHuman](https://github.com/makehumancommunity/makehuman), assets released under CC0 1.0.
-- 3D viewer: uses [three.js](https://threejs.org), MIT License ([text](THIRD_PARTY_LICENSES.txt)).
+- 3D viewer: uses [three.js](https://threejs.org), MIT License ([text](third_party/threejs-notice.txt)).
 - Inspired by the Farnese Atlas, National Archaeological Museum, Naples.
 - Made with Claude Code.
 
